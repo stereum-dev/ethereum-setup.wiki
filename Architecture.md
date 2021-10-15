@@ -1,3 +1,5 @@
+Version compatibility: 1.9
+
 # High level overview
 
 There are different components with different responsibilities, these are:
