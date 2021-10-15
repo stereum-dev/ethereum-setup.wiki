@@ -1,1 +1,2 @@
-Welcome to the ethereum-setup wiki!
+# Welcome to the Stereum Ethereum Node Setup wiki!
+This wiki is a collection of documents describing different technical aspects of Stereum Ethereum Node Setup. It aims to provide high-level information down to in-depth knowledge on how it works, targeting inexperienced users to security reviewers.
